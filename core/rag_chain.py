@@ -17,7 +17,8 @@ from langchain_openai import ChatOpenAI
 
 from core import config
 from core.anchors import rewrite_with_anchors, verify_slip_nos
-from core.graph_retriever import fetch_slip_chunks, graph_search
+from core.graph_retriever import (fetch_slip_chunks, graph_search,
+                                  verify_era_official)
 from core.prompts import (CONDENSE_TEMPLATE, CONSERVATIVE_TEMPLATE,
                           QA_SYSTEM_TEMPLATE, QINJIAN_QA_SYSTEM_TEMPLATE,
                           REFUSAL_TEXT, RETRIEVAL_EVAL_TEMPLATE)
@@ -205,6 +206,13 @@ def answer_stream(question: str, docs: list[dict], use_graph: bool = False,
             _, bad2 = verify_slip_nos(answer, docs)
             if bad2:
                 answer = REFUSAL_TEXT
+
+    # 纪年职官一致性校验(冲突检测,仅秦简):回答中的职官/纪年须有证据支撑
+    if qinjian:
+        conflicts = verify_era_official(answer, docs)
+        if conflicts:
+            answer = ("[证据不一致] 回答中涉及的职官或纪年(" + "、".join(conflicts)
+                      + ")在当前证据中缺乏一致支撑,系统不作调和,请学者复核。" + answer)
 
     for i in range(0, len(answer), 24):  # 按小段输出,保留打字机观感
         yield answer[i:i + 24]

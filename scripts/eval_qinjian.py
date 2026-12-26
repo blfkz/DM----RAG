@@ -131,12 +131,14 @@ def main():
         # C 我们的方法(锚点引导校正版;--graph 时启用图谱证据 = C-3 组)
         t0 = time.time()
         c = "".join(answer_stream(q, docs, use_graph=args.graph))
+        conflict_marked = "[证据不一致]" in c
         cited = len(finalize_citations(c, docs)) if docs else 0
         if ("没有找到" in c or c.startswith("抱歉") or "资料未记载" in c or c.startswith("未见")):
             ct, csup = 1, 1
         else:
             ct, csup = judge(c, context)
-        entry["C"] = {"answer": c, "total": ct, "supported": csup, "citations": cited}
+        entry["C"] = {"answer": c, "total": ct, "supported": csup, "citations": cited,
+                      "conflict_marked": conflict_marked}
         print(f"  C 幻觉率 {(ct - csup) / ct * 100:.1f}% (引用{cited}条, {time.time()-t0:.0f}s)")
 
         results.append(entry)

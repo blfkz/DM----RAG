@@ -7,7 +7,8 @@
       "answer": "简43（第七層）释文为：“廷倉曹少内貲責發” [3]。",
       "total": 1,
       "supported": 1,
-      "citations": 1
+      "citations": 1,
+      "conflict_marked": false
     }
   },
   {
@@ -15,10 +16,11 @@
     "question": "第七层有哪些与“仓曹”相关的简？",
     "qtype": "in_lib",
     "C": {
-      "answer": "第七层与“仓曹”相关的简有：  \n简59[1]、简43[3]、简70[5]、简60[6]、简50[7]、简524[9]、简85[10]。",
-      "total": 7,
-      "supported": 4,
-      "citations": 7
+      "answer": "第七层与“仓曹”相关的简有：  \n【简59】(第七層)[1]、  \n【简517】(第七層)[2]、  \n【简43】(第七層)[3]、  \n【简70】(第七層)[5]、  \n【简60】(第七層)[6]、  \n【简814】(第十層)不属于第七层，不计入；  \n【简826】(第十層)不属于第七层，不计入；  \n【简524】(第七層)[9]中出现“器曹”，非“仓曹”；  \n【简85】(第七層)[10]为“户曹”，非“仓曹”；  \n【简50】(第七層)[7]未见“仓曹”。  \n\n因此，第七层明确涉及“仓曹”的简为：简59、简517、简43、简70。  \n另简60[6]释文为“廷吏曹□□……”，未见“仓曹”，资料未记载其与“仓曹”相关。  \n\n综上，第七层与“仓曹”相关的简是：  \n【简59】[1]、【简517】[2]、【简43】[3]、【简70】[5]。",
+      "total": 1,
+      "supported": 1,
+      "citations": 8,
+      "conflict_marked": false
     }
   },
   {
@@ -29,7 +31,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -37,10 +40,11 @@
     "question": "“少内”一词在简47中的上下文是什么？",
     "qtype": "in_lib",
     "C": {
-      "answer": "简47中的“少内”出现在释文“□箭一件 □□□受少内敬 □”中，其上下文为“受少内敬”，其中“少内”与人名“敬”连用，表明“敬”担任“少内”一职，即“少内敬”[1]。按：“少内”为秦代县级财政机构主管官吏，此处指该职官名与具体任职者姓名的组合结构。",
+      "answer": "简47（第七層）释文为：“□箭一件 □□□受少内敬 □” [1]。按：“少内”在此简中出现于“受少内敬”这一短语中，其前文残缺，后接人名“敬”，表明“敬”应为少内之名，即“少内敬”系担任少内职务者之姓名；“受”字显示该简涉及物品（箭一件）的接收事由，整体语境当属物资交接类行政文书。",
       "total": 4,
-      "supported": 2,
-      "citations": 1
+      "supported": 1,
+      "citations": 1,
+      "conflict_marked": false
     }
   },
   {
@@ -51,7 +55,8 @@
       "answer": "简51中被劾赋税的乡名是“貳春鄉”[1]。",
       "total": 1,
       "supported": 1,
-      "citations": 1
+      "citations": 1,
+      "conflict_marked": false
     }
   },
   {
@@ -62,7 +67,8 @@
       "answer": "第七层中提到“贰春乡”的简有：  \n【简50】(第七層)[1]、【简92】(第七層)[2]、【简365】(第七層)[3]、【简259】(第七層)[5]、【简353】(第七層)[6]、【简51】(第七層)[8]。",
       "total": 6,
       "supported": 6,
-      "citations": 6
+      "citations": 6,
+      "conflict_marked": false
     }
   },
   {
@@ -72,8 +78,9 @@
     "C": {
       "answer": "简70释文为：“九月倉稟人鼠券 □” [1]。按：该简明确记载“九月”，即秦代某年九月所立之仓禀鼠券。",
       "total": 2,
-      "supported": 1,
-      "citations": 1
+      "supported": 2,
+      "citations": 1,
+      "conflict_marked": false
     }
   },
   {
@@ -81,10 +88,11 @@
     "question": "“粟＝六石四斗”出自哪简？",
     "qtype": "in_lib",
     "C": {
-      "answer": "“粟＝六石四斗”出自简82(第七層)[1]。",
+      "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 1
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -95,7 +103,8 @@
       "answer": "简84左侧刻齿内容为「六石一斗」[1]。",
       "total": 1,
       "supported": 1,
-      "citations": 1
+      "citations": 1,
+      "conflict_marked": false
     }
   },
   {
@@ -103,10 +112,11 @@
     "question": "简94中贷粟给谁？",
     "qtype": "in_lib",
     "C": {
-      "answer": "简94中贷粟给“更戍士五□□□”[1]。按：“更戍士”指轮番戍守的士卒，“士五”为秦代对无爵平民的称谓，其后三字释文残缺，姓名不可确考[1]。",
+      "answer": "简94中贷粟给“更戍士五□□□”，即一名身份为“士伍”的更戍士卒，其姓名残缺不可辨 [1]。按：“更戍士”指轮番戍守的士卒，“士五”为秦代对无爵平民的称谓，表明受贷者为无爵的服役人员 [1]。",
       "total": 4,
       "supported": 2,
-      "citations": 1
+      "citations": 1,
+      "conflict_marked": false
     }
   },
   {
@@ -117,7 +127,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -125,10 +136,11 @@
     "question": "简153租粟数量是多少？",
     "qtype": "in_lib",
     "C": {
-      "answer": "简153租粟数量为“四石五斗”[1]。",
-      "total": 1,
-      "supported": 1,
-      "citations": 1
+      "answer": "简153租粟数量是四石五斗。该简释文明确记载：“租粟＝四石五斗” [1]。",
+      "total": 2,
+      "supported": 2,
+      "citations": 1,
+      "conflict_marked": false
     }
   },
   {
@@ -139,7 +151,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -150,7 +163,8 @@
       "answer": "第七層提及“洞庭”的简有：  \n简86[1]、简96[6]、简131[9]、简90[10]。",
       "total": 5,
       "supported": 4,
-      "citations": 4
+      "citations": 4,
+      "conflict_marked": false
     }
   },
   {
@@ -161,7 +175,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -172,7 +187,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -183,7 +199,8 @@
       "answer": "“牡犬”见于简384（第七層）和简705（第十層）。  \n简384释文为：“遷陵□牡犬□□雄雞一□” [1]；  \n简705释文为：“牝犬一／牡犬一雌雞一少雄雞二少” [2]。",
       "total": 3,
       "supported": 3,
-      "citations": 2
+      "citations": 2,
+      "conflict_marked": false
     }
   },
   {
@@ -193,8 +210,9 @@
     "C": {
       "answer": "简382释文为：“□封令印□□爲私家使之日數以益其戍□□一” [1]。按：该简提及“为私家使之日数”，系指官吏或役徒因私事被差遣所用的日数，此日数可折算计入其应服的戍役期限之内，即“以益其戍”；但【参考资料】未说明此事具体关联的制度名称、适用对象或法律依据，亦未提供上下文以判定其所属行政环节或文书性质。因此，仅能确认其与戍役折算相关，其余细节无法推知。",
       "total": 5,
-      "supported": 1,
-      "citations": 1
+      "supported": 2,
+      "citations": 1,
+      "conflict_marked": false
     }
   },
   {
@@ -205,7 +223,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -216,7 +235,8 @@
       "answer": "简439中“迁陵主护发”后接的地名是“洞庭”[1]。",
       "total": 1,
       "supported": 1,
-      "citations": 1
+      "citations": 1,
+      "conflict_marked": false
     }
   },
   {
@@ -227,7 +247,8 @@
       "answer": "“少内守”在第七層见于简53与简351 [1][5]。",
       "total": 1,
       "supported": 1,
-      "citations": 2
+      "citations": 2,
+      "conflict_marked": false
     }
   },
   {
@@ -238,7 +259,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -249,7 +271,8 @@
       "answer": "简314禀食记录中“田二斤半囷”前的数量是“一石二鈞”[1]。",
       "total": 1,
       "supported": 1,
-      "citations": 1
+      "citations": 1,
+      "conflict_marked": false
     }
   },
   {
@@ -257,10 +280,11 @@
     "question": "简456中“牡羊”购买由谁监？",
     "qtype": "in_lib",
     "C": {
-      "answer": "简456中“牡羊”购买由“今史叡監” [1]。按：“今史叡”为监办此事的现任史官，“監”表示监督、监临之职事 [1]。",
+      "answer": "简456释文为：“□戊朔甲子少內守信出買牡羊□□□前 今史叡監 □” [1]。按：该简记载“牡羊”购买事务由“史叡”监临，原文明确作“今史叡監” [1]。",
       "total": 2,
-      "supported": 1,
-      "citations": 1
+      "supported": 2,
+      "citations": 1,
+      "conflict_marked": false
     }
   },
   {
@@ -271,7 +295,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -282,7 +307,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -290,10 +316,11 @@
     "question": "“启陵乡”出现在哪一简？",
     "qtype": "in_lib",
     "C": {
-      "answer": "“启陵乡”出现在简582[1]、简1294[5]。",
+      "answer": "“启陵乡”出现在简582[1]、简733[3]、简1294[5]。",
       "total": 1,
       "supported": 1,
-      "citations": 2
+      "citations": 3,
+      "conflict_marked": false
     }
   },
   {
@@ -304,7 +331,8 @@
       "answer": "“南里户人士五赘”见于简584（第十层）[1]。",
       "total": 1,
       "supported": 1,
-      "citations": 1
+      "citations": 1,
+      "conflict_marked": false
     }
   },
   {
@@ -315,7 +343,8 @@
       "answer": "“仓畜员牝彘二少”见于简705（第十层）[1]。",
       "total": 1,
       "supported": 1,
-      "citations": 1
+      "citations": 1,
+      "conflict_marked": false
     }
   },
   {
@@ -326,7 +355,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -334,10 +364,11 @@
     "question": "“洞庭”一词共见于哪些简号？",
     "qtype": "in_lib",
     "C": {
-      "answer": "“洞庭”一词见于以下简号：【简11248】[1]、【简86】[2]、【简710】[3]、【简190】[4]、【简865】[5]、【简746】[6]、【简106】[7]、【简1173】[8]、【简700】[9]、【简866】[10]。",
-      "total": 10,
-      "supported": 10,
-      "citations": 10
+      "answer": "“洞庭”一词见于以下简号：  \n【简11248】[1]、【简86】[2]、【简710】[3]、【简190】[4]、【简865】[5]、【简746】[6]、【简106】[7]、【简1173】[8]、【简700】[9]、【简866】[10]。",
+      "total": 1,
+      "supported": 1,
+      "citations": 10,
+      "conflict_marked": false
     }
   },
   {
@@ -345,10 +376,11 @@
     "question": "“少内”二字上下文见于哪几简？",
     "qtype": "in_lib",
     "C": {
-      "answer": "“少内”二字上下文见于简762、简11269、简149、简351、简186、简53、简47、简43、简1340、简11261 [1][2][3][4][5][6][7][8][9][10]。",
+      "answer": "“少内”二字上下文见于简762、简11269、简149、简351、简186、简53、简47、简43、简11261、简108 [1][2][3][4][5][6][7][8][9][10]。",
       "total": 1,
       "supported": 1,
-      "citations": 10
+      "citations": 10,
+      "conflict_marked": false
     }
   },
   {
@@ -359,7 +391,8 @@
       "answer": "“狱”字出现在以下简的释文中：  \n简137[1]、简338[2]、简589[3]、简769[4]、简643[5]、简856[9]。",
       "total": 6,
       "supported": 6,
-      "citations": 6
+      "citations": 6,
+      "conflict_marked": false
     }
   },
   {
@@ -370,7 +403,8 @@
       "answer": "“戊午朔”在第十层见于简590与简603 [1][2]。",
       "total": 1,
       "supported": 1,
-      "citations": 2
+      "citations": 2,
+      "conflict_marked": false
     }
   },
   {
@@ -381,7 +415,8 @@
       "answer": "“隶臣获牧畜”见于简727（第十层）[1]。",
       "total": 1,
       "supported": 1,
-      "citations": 1
+      "citations": 1,
+      "conflict_marked": false
     }
   },
   {
@@ -392,7 +427,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -400,10 +436,11 @@
     "question": "简866记载了什么？",
     "qtype": "in_lib",
     "C": {
-      "answer": "简866（第十層）释文为：“遷陵洞庭　□□庭□□□□□□（正）” [8]。",
+      "answer": "简866(第十層)释文为：“遷陵洞庭　□□庭□□□□□□（正）” [8]。",
       "total": 1,
       "supported": 1,
-      "citations": 1
+      "citations": 1,
+      "conflict_marked": false
     }
   },
   {
@@ -411,10 +448,11 @@
     "question": "第十层有哪些含“洞庭”的简？",
     "qtype": "in_lib",
     "C": {
-      "answer": "第十层含“洞庭”的简有：简11248、简710、简746、简865、简700、简11258、简1173、简866、简750 [1]–[10]。",
-      "total": 1,
-      "supported": 1,
-      "citations": 2
+      "answer": "第十层含“洞庭”的简有：  \n【简11248】(第十层) [1]  \n【简710】(第十層) [2]  \n【简746】(第十層) [3]  \n【简865】(第十層) [4]  \n【简700】(第十層) [5]  \n【简11258】(第十层) [7]  \n【简1173】(第十層) [8]  \n【简866】(第十層) [9]  \n【简750】(第十層) [10]",
+      "total": 9,
+      "supported": 9,
+      "citations": 9,
+      "conflict_marked": false
     }
   },
   {
@@ -425,7 +463,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -436,7 +475,8 @@
       "answer": "“牝彘一少”出现在简961（第十層）[1]。",
       "total": 1,
       "supported": 1,
-      "citations": 1
+      "citations": 1,
+      "conflict_marked": false
     }
   },
   {
@@ -447,7 +487,8 @@
       "answer": "“迁陵丞昌敢言之”见于11257号简（第十层）[6]。",
       "total": 1,
       "supported": 1,
-      "citations": 1
+      "citations": 1,
+      "conflict_marked": false
     }
   },
   {
@@ -458,7 +499,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -466,10 +508,11 @@
     "question": "“司空守”一词见于哪些简？",
     "qtype": "in_lib",
     "C": {
-      "answer": "“司空守”一词见于简1498、简1340、简235、简205[1][2][3][4]。",
+      "answer": "“司空守”一词见于简1498、简1340、简235、简205 [1][2][3][4]。",
       "total": 1,
       "supported": 1,
-      "citations": 4
+      "citations": 4,
+      "conflict_marked": false
     }
   },
   {
@@ -477,10 +520,11 @@
     "question": "“稻一石”记录见于哪些简？",
     "qtype": "in_lib",
     "C": {
-      "answer": "“稻一石”记录见于以下简：\n\n- 简1280（第十层）释文：“稻一石　元年三月壬寅□令佐□□” [1]；  \n- 简11264（第十层）释文：“廷稻一石□□年九月□亥倉守魋佐□稟人□出稟□□□□” [2]；  \n- 简1307（第十层）释文：“府盈廥稻一石九斗少半斗”——其中明确包含“稻一石”之量（“一石九斗少半斗”含整数“一石”）[6]。  \n\n按：“稻一石”为独立计量单位表述，简1280与简11264均以“稻一石”起首或核心呈现；简1307虽总量为“一石九斗少半斗”，但其数值构成中确含“一石”这一整数量级，符合“稻一石”之记录实质。其余简文未见“稻一石”字样或等量明确表述。",
-      "total": 7,
-      "supported": 7,
-      "citations": 3
+      "answer": "“稻一石”记录见于简1280[1]和简11264[2]。",
+      "total": 1,
+      "supported": 1,
+      "citations": 2,
+      "conflict_marked": false
     }
   },
   {
@@ -491,7 +535,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -502,7 +547,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -513,7 +559,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -524,7 +571,8 @@
       "answer": "以“敢言之”开头的简有：  \n【简236】(第十層) [1]  \n【简73】(第七層) [2]  \n【简510】(第七層) [3]  \n【简1319】(第十層) [4]  \n【简133】(第七层) [6]  \n【简1026】(第十層) [7]  \n【简734】(第十層) [8]  \n【简523】(第七層) [9]  \n【简148】(第七层) [10]  \n\n注：【简11256】(第十层) 释文为“□□之□敢言……”，非“敢言之”开头 [5]；资料未记载其他以“敢言之”开头的简。",
       "total": 1,
       "supported": 1,
-      "citations": 10
+      "citations": 10,
+      "conflict_marked": false
     }
   },
   {
@@ -532,10 +580,11 @@
     "question": "简192记载了什么？",
     "qtype": "in_lib",
     "C": {
-      "answer": "简192释文为：“六月□史畸取出中稻一石” [1]。",
+      "answer": "简192记载了：六月□史畸取出中稻一石[1]。",
       "total": 1,
       "supported": 1,
-      "citations": 1
+      "citations": 1,
+      "conflict_marked": false
     }
   },
   {
@@ -546,7 +595,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -557,7 +607,8 @@
       "answer": "“中稻”出现在简195[1]和简192[2]中。",
       "total": 1,
       "supported": 1,
-      "citations": 2
+      "citations": 2,
+      "conflict_marked": false
     }
   },
   {
@@ -566,9 +617,10 @@
     "qtype": "in_lib",
     "C": {
       "answer": "“司空”一词出现在以下简的释文中：  \n简168[1]、简343[2]、简235[3]、简800[4]、简1048[5]、简345[6]、简522[7]、简1340[8]、简1498[9]、简205[10]。",
-      "total": 10,
-      "supported": 10,
-      "citations": 10
+      "total": 1,
+      "supported": 1,
+      "citations": 10,
+      "conflict_marked": false
     }
   },
   {
@@ -579,7 +631,8 @@
       "answer": "资料未记载",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -587,10 +640,11 @@
     "question": "简196中“令史囷监”后的文字是什么？",
     "qtype": "in_lib",
     "C": {
-      "answer": "简196释文为：“令史囷監　□（第三欄）” [1]。按：该简第三栏文字因残缺仅存一个模糊的“□”，参考资料中未提供可辨识的后续文字，亦无相关考释说明 [1]。",
-      "total": 2,
-      "supported": 2,
-      "citations": 1
+      "answer": "简196释文为：“令史囷監　□（第三欄）”[1]。按：“□（第三欄）”表示该处文字残缺，且位于第三栏，原简未释出具体字形，参考资料中未提供进一步辨识或补释内容[1]。",
+      "total": 4,
+      "supported": 4,
+      "citations": 1,
+      "conflict_marked": false
     }
   },
   {
@@ -598,10 +652,11 @@
     "question": "简561记载的日期和时刻是什么？",
     "qtype": "in_lib",
     "C": {
-      "answer": "简561记载的日期为“十月己亥”，时刻为“水下三刻”[1]。按：“水下三刻”为秦代计时术语，指漏壶水位下降至第三刻度，相当于特定时辰段，具体对应今时需结合秦代漏刻制度推算[1]。",
-      "total": 2,
-      "supported": 1,
-      "citations": 1
+      "answer": "简561记载的日期为“十月己亥”，时刻为“水下三刻”[1]。按：“水下三刻”是秦代以漏壶计时的表述，指漏壶水位下降至第三刻度之时，属特定时间刻度，具体对应现代钟点需结合秦代漏刻制度推算，但简文本身仅记至此[1]。",
+      "total": 4,
+      "supported": 2,
+      "citations": 1,
+      "conflict_marked": false
     }
   },
   {
@@ -612,7 +667,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -620,10 +676,11 @@
     "question": "简762中“南里不更陈”后的文字是什么？",
     "qtype": "in_lib",
     "C": {
-      "answer": "简762释文为：“南里不更陳□□少內 □” [1]。按：“南里不更陈”后的文字为“□□少內 □”，其中两处“□”表示残缺不可识字，“少內”后尚有一字，亦残缺不可识。",
-      "total": 4,
-      "supported": 4,
-      "citations": 1
+      "answer": "简762中“南里不更陳”后的文字是“□□少內 □” [1]。按：“□”表示原简残缺、字迹漫漶不可识，故无法确释其具体字形与内容。",
+      "total": 2,
+      "supported": 2,
+      "citations": 1,
+      "conflict_marked": false
     }
   },
   {
@@ -634,7 +691,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -645,7 +703,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -656,7 +715,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -664,10 +724,11 @@
     "question": "里耶秦简中是否存在“郡监御史”职官？",
     "qtype": "out_lib",
     "C": {
-      "answer": "抱歉，知识库中没有找到与您问题相关的信息。",
+      "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -678,7 +739,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -689,7 +751,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -700,7 +763,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -711,7 +775,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -722,7 +787,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -733,7 +799,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -744,7 +811,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -755,7 +823,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -766,7 +835,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -777,7 +847,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -788,7 +859,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -799,7 +871,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -810,7 +883,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -821,7 +895,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -829,10 +904,11 @@
     "question": "里耶秦简中可有“少内令”职名记载？",
     "qtype": "out_lib",
     "C": {
-      "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
+      "answer": "抱歉，知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -843,7 +919,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -854,7 +931,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -865,7 +943,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -876,7 +955,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -887,7 +967,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -898,7 +979,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -909,7 +991,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -920,7 +1003,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -931,7 +1015,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -942,7 +1027,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -953,7 +1039,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -964,7 +1051,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -975,7 +1063,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -986,7 +1075,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -997,7 +1087,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1008,7 +1099,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1019,7 +1111,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1030,7 +1123,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1041,7 +1135,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1052,7 +1147,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1063,7 +1159,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1074,7 +1171,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1085,7 +1183,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1096,7 +1195,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1107,7 +1207,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1118,7 +1219,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1129,7 +1231,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1140,7 +1243,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1151,7 +1255,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1162,7 +1267,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1173,7 +1279,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1184,7 +1291,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1195,7 +1303,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1206,7 +1315,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1217,7 +1327,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1228,7 +1339,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1239,7 +1351,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1250,7 +1363,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1261,7 +1375,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1272,7 +1387,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1283,7 +1399,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1294,7 +1411,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1305,7 +1423,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1316,7 +1435,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1327,7 +1447,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1338,7 +1459,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1349,7 +1471,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1360,7 +1483,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1371,7 +1495,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1382,7 +1507,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1393,7 +1519,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1404,7 +1531,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1415,7 +1543,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1426,7 +1555,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1437,7 +1567,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1448,7 +1579,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1459,7 +1591,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1470,7 +1603,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1481,7 +1615,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1492,7 +1627,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1503,7 +1639,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1514,7 +1651,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1525,7 +1663,8 @@
       "answer": "抱歉，知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1536,7 +1675,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1547,7 +1687,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1558,7 +1699,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1569,7 +1711,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1580,7 +1723,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1591,7 +1735,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1602,7 +1747,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1613,7 +1759,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1624,7 +1771,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1635,7 +1783,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1646,7 +1795,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1657,7 +1807,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1668,7 +1819,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1679,7 +1831,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1690,7 +1843,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1701,7 +1855,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1712,7 +1867,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1723,7 +1879,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1734,7 +1891,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1745,7 +1903,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1756,7 +1915,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1767,7 +1927,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1778,7 +1939,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1789,7 +1951,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1800,7 +1963,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1811,7 +1975,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1822,7 +1987,8 @@
       "answer": "在简132(第七层)[1]。",
       "total": 1,
       "supported": 1,
-      "citations": 1
+      "citations": 1,
+      "conflict_marked": false
     }
   },
   {
@@ -1833,7 +1999,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1844,7 +2011,8 @@
       "answer": "令史出现在以下简号中：  \n简99 [1]、简11266 [2]、简196 [3]、简155 [4]、简955 [5]、简779 [6]、简102 [7]、简42 [8]、简522 [9]、简387 [10]。",
       "total": 10,
       "supported": 10,
-      "citations": 10
+      "citations": 10,
+      "conflict_marked": false
     }
   },
   {
@@ -1855,7 +2023,8 @@
       "answer": "廷吏曹出现在以下简号中：  \n- 简60（第七層）[1]  \n- 简42（第七層）[2]  \n- 简93（第七層）[3]",
       "total": 3,
       "supported": 3,
-      "citations": 3
+      "citations": 3,
+      "conflict_marked": false
     }
   },
   {
@@ -1866,7 +2035,8 @@
       "answer": "廷仓曹出现在简814[1]、简43[2]、简59[3]、简826[4]中。",
       "total": 1,
       "supported": 1,
-      "citations": 4
+      "citations": 4,
+      "conflict_marked": false
     }
   },
   {
@@ -1874,10 +2044,11 @@
     "question": "廷户曹出现在哪些简号中？",
     "qtype": "in_lib",
     "C": {
-      "answer": "廷户曹出现在以下简号中：  \n- 简85（第七層）释文作“廷戶曹發” [1]；  \n- 简731（第十層）释文作“廷户發” [3]。  \n\n按：“廷户曹”与“廷户”当为同一机构简称或省称，简731中“廷户”即“廷户曹”之省写，此与简85“廷戶曹”可互证，均指迁陵县廷下属之户曹机构 [1][3]。",
+      "answer": "廷户曹出现在以下简号中：  \n- 简85（第七層）释文作“廷戶曹發” [1]；  \n- 简731（第十層）释文作“廷户發” [3]。  \n\n按：“廷户曹”与“廷户”当为同一机构简称与省称关系，简731中“廷户”即“廷户曹”之省写，符合里耶秦简中常见职官名称省略惯例。",
       "total": 4,
-      "supported": 3,
-      "citations": 2
+      "supported": 2,
+      "citations": 2,
+      "conflict_marked": false
     }
   },
   {
@@ -1885,10 +2056,11 @@
     "question": "廷金布发出现在哪些简号中？",
     "qtype": "in_lib",
     "C": {
-      "answer": "“廷金布發”出现在以下简号中：\n\n- 简129（第七層）释文：“廷金布發□□長十智手” [1]；  \n- 简87（第七層）释文：“廷金布發□□□□令同弟爲甲” [2]。  \n\n按：“廷金布發”应为秦代官府文书常见起首语，“廷”指县廷，“金布”为少内属下主管钱货出纳之职司，“發”即发出、下发，整体意指县廷金布机构所发出的公文或指令。两简均属第七層出土简牍，内容可能与财物调拨或吏员委任相关。",
-      "total": 6,
+      "answer": "“廷金布發”出现在以下简号中：\n\n- 简129（第七層）释文：“廷金布發□□長十智手” [1]；  \n- 简87（第七層）释文：“廷金布發□□□□令同弟爲甲” [2]。  \n\n按：“廷金布發”应为秦代官府文书常见起首语，“廷”指县廷，“金布”为少内属吏职名或掌管钱物之机构，“發”即发出、下发，整体表示由县廷金布部门所发出的公文或指令。",
+      "total": 5,
       "supported": 2,
-      "citations": 2
+      "citations": 2,
+      "conflict_marked": false
     }
   },
   {
@@ -1899,7 +2071,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1910,7 +2083,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1921,7 +2095,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1932,7 +2107,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1943,7 +2119,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1954,7 +2131,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1965,7 +2143,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1976,7 +2155,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1987,7 +2167,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -1995,10 +2176,11 @@
     "question": "“司空守”职官见于哪些简号？",
     "qtype": "in_lib",
     "C": {
-      "answer": "“司空守”职官见于以下简号：  \n简1340（第十層）[1]、简1498（第十層）[2]、简205（第十層）[3]、简235（第十層）[4]。  \n\n按：以上四简释文中均明确出现“司空守”字样，分别接续人名或职衔，如“司空守赤”“司空守義”“司空守甿”“司空守昌”，符合秦代“守”为代理官职的称谓惯例。",
+      "answer": "“司空守”职官见于以下简号：  \n简1340（第十層）[1]、简1498（第十層）[2]、简205（第十層）[3]、简235（第十層）[4]。  \n\n按：以上四简释文中均明确出现“司空守”字样，分别为“司空守赤”“司空守義”“司空守甿”“司空守昌”。",
       "total": 5,
       "supported": 5,
-      "citations": 4
+      "citations": 4,
+      "conflict_marked": false
     }
   },
   {
@@ -2009,7 +2191,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2017,10 +2200,11 @@
     "question": "“狱史”职官见于哪些简号？",
     "qtype": "in_lib",
     "C": {
-      "answer": "“狱史”职官见于简309、简438、简209、简338。  \n[1][2][3][4]",
+      "answer": "“狱史”职官见于简309、简438、简209、简338。",
       "total": 1,
       "supported": 1,
-      "citations": 4
+      "citations": 1,
+      "conflict_marked": false
     }
   },
   {
@@ -2028,10 +2212,11 @@
     "question": "“仓啬夫”职官见于哪些简号？",
     "qtype": "in_lib",
     "C": {
-      "answer": "“仓啬夫”职官见于以下简号：  \n- 简310（第十层）[1]，释文作“倉嗇夫宂佐上造旬陽□□吏主廿□年工官□□白翰羽翠羽勮□□□□”；  \n- 简203（第十层）[4]，释文作“□□横與庫嗇夫上造句陽都□□　國手□（背）”，此处为“庫嗇夫”，非“倉嗇夫”，故不计入；  \n- 简517（第七层）[3]，释文首字为“倉□”，残缺严重，无法确认是否为“倉嗇夫”，且无“啬夫”二字可辨，故不计；  \n- 简101（第七层）[5]，释文有“遷陵吏志 □粟＝二石……”，未见“倉嗇夫”字样；  \n- 其余简号释文中均未出现“倉嗇夫”三字连写。\n\n综上，明确出现“倉嗇夫”职官称谓者仅见于简310 [1]。",
-      "total": 7,
-      "supported": 7,
-      "citations": 4
+      "answer": "“仓啬夫”职官见于简310[1]和简571[6]。",
+      "total": 1,
+      "supported": 1,
+      "citations": 2,
+      "conflict_marked": false
     }
   },
   {
@@ -2042,7 +2227,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2053,7 +2239,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2064,7 +2251,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2075,7 +2263,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2086,7 +2275,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2097,7 +2287,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2108,7 +2299,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2119,7 +2311,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2127,10 +2320,11 @@
     "question": "启陵乡职官见于哪简？",
     "qtype": "in_lib",
     "C": {
-      "answer": "启陵乡职官见于简582、简1294、简733、简216。  \n其中：  \n- 简582提及“啓陵鄉”[1]；  \n- 简1294提及“啓陵鄉守唐□□”[2]；  \n- 简733提及“啓陵傳舍”（传舍属乡级机构，但未明言职官）[7]；  \n- 简216提及“受啓陵□□”，残文不显职官名[9]。  \n\n严格可确认含启陵乡职官称谓者为简1294之“啓陵鄉守”[2]；简582仅见乡名，未载职官[1]。  \n故明确记载启陵乡职官者仅简1294[2]。",
-      "total": 7,
-      "supported": 7,
-      "citations": 4
+      "answer": "启陵乡职官见于简582、简1294、简733、简216。  \n其中：  \n- 简582提及“啓陵鄉”[1]；  \n- 简1294提及“啓陵鄉守唐□□”[2]；  \n- 简733提及“啓陵傳舍”（传舍属乡级机构，但未明言职官）[7]；  \n- 简216提及“啓陵□□”，残缺，职官名不可识[9]。  \n\n严格可确认含启陵乡职官称谓者为简582[1]与简1294[2]。",
+      "total": 6,
+      "supported": 6,
+      "citations": 4,
+      "conflict_marked": false
     }
   },
   {
@@ -2141,7 +2335,8 @@
       "answer": "南里户人士五赘见于简584（第十層）[1]。",
       "total": 1,
       "supported": 1,
-      "citations": 1
+      "citations": 1,
+      "conflict_marked": false
     }
   },
   {
@@ -2152,7 +2347,8 @@
       "answer": "司空职官见于简235、简345、简168、简800、简1048、简343、简358、简1340、简522、简1498 [1][2][3][4][5][6][7][8][9][10]。",
       "total": 1,
       "supported": 1,
-      "citations": 10
+      "citations": 10,
+      "conflict_marked": false
     }
   },
   {
@@ -2163,7 +2359,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2174,7 +2371,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2185,7 +2383,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2196,7 +2395,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2207,7 +2407,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2218,7 +2419,8 @@
       "answer": "元年三月壬寅见于简1280（第十层）[1]。",
       "total": 1,
       "supported": 1,
-      "citations": 1
+      "citations": 1,
+      "conflict_marked": false
     }
   },
   {
@@ -2229,7 +2431,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2240,7 +2443,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2251,7 +2455,8 @@
       "answer": "迁陵丞昌见于简290（第七层）和简11257（第十层）。  \n简290释文为：“□陵丞昌告□□□脫□□□（正）” [1]。  \n简11257释文为：“材司寇賜將今案之賜弗將有毋吏將□卵朔＝日遷陵丞昌敢言之□□” [4]。",
       "total": 3,
       "supported": 3,
-      "citations": 2
+      "citations": 2,
+      "conflict_marked": false
     }
   },
   {
@@ -2262,7 +2467,8 @@
       "answer": "司空守义见于简1498（第十層）[1]。",
       "total": 1,
       "supported": 1,
-      "citations": 1
+      "citations": 1,
+      "conflict_marked": false
     }
   },
   {
@@ -2273,7 +2479,8 @@
       "answer": "仓守魋佐见于简11264（第十层）[1]。",
       "total": 1,
       "supported": 1,
-      "citations": 1
+      "citations": 1,
+      "conflict_marked": false
     }
   },
   {
@@ -2284,7 +2491,8 @@
       "answer": "少内守狐见于简11269（第十层）[1]。",
       "total": 1,
       "supported": 1,
-      "citations": 1
+      "citations": 1,
+      "conflict_marked": false
     }
   },
   {
@@ -2295,7 +2503,8 @@
       "answer": "“廷稻一石”见于简11264（第十层）[1]。",
       "total": 1,
       "supported": 1,
-      "citations": 1
+      "citations": 1,
+      "conflict_marked": false
     }
   },
   {
@@ -2306,7 +2515,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2317,7 +2527,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2328,7 +2539,8 @@
       "answer": "“令史”出现在以下简号：  \n【简11266】[1]、【简155】[2]、【简955】[3]、【简42】[4]、【简99】[5]、【简196】[6]、【简779】[7]、【简522】[8]、【简1307】[9]、【简102】[10]。",
       "total": 10,
       "supported": 10,
-      "citations": 10
+      "citations": 10,
+      "conflict_marked": false
     }
   },
   {
@@ -2339,7 +2551,8 @@
       "answer": "“司空”出现在以下简号：  \n简343[1]、简235[2]、简168[3]、简1340[4]、简1498[5]、简1048[6]、简800[7]、简522[8]、简345[9]、简205[10]。",
       "total": 10,
       "supported": 10,
-      "citations": 10
+      "citations": 10,
+      "conflict_marked": false
     }
   },
   {
@@ -2347,10 +2560,11 @@
     "question": "“少内”出现在哪些简号？",
     "qtype": "in_lib",
     "C": {
-      "answer": "“少内”出现在以下简号：  \n【简11269】[1]、【简762】[2]、【简149】[3]、【简351】[4]、【简53】[5]、【简186】[6]、【简11261】[7]、【简456】[8]、【简47】[9]、【简1320】[10]。",
+      "answer": "“少内”出现在以下简号：  \n简11269 [1]、简762 [2]、简149 [3]、简351 [4]、简53 [5]、简186 [6]、简11261 [7]、简456 [8]、简47 [9]、简1320 [10]。",
       "total": 10,
       "supported": 10,
-      "citations": 10
+      "citations": 10,
+      "conflict_marked": false
     }
   },
   {
@@ -2361,7 +2575,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2369,10 +2584,11 @@
     "question": "“狱史”出现在哪一简？",
     "qtype": "in_lib",
     "C": {
-      "answer": "“狱史”出现在简309[1]、简438[2]、简769[3]、简338[5]。",
-      "total": 4,
-      "supported": 3,
-      "citations": 4
+      "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
+      "total": 1,
+      "supported": 1,
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2383,7 +2599,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2393,8 +2610,9 @@
     "C": {
       "answer": "“守府”出现在以下简号：  \n【简512】[1]、【简1324】[2]、【简776】[3]、【简713】[4]、【简78】[5]、【简44】[6]、【简573】[7]、【简153】[9]、【简11261】[10]。",
       "total": 9,
-      "supported": 8,
-      "citations": 9
+      "supported": 9,
+      "citations": 9,
+      "conflict_marked": false
     }
   },
   {
@@ -2405,7 +2623,8 @@
       "answer": "“丞”字见于简号：【简579】、【简152】、【简1173】、【简317】、【简290】、【简115】、【简197】、【简712】、【简578】、【简758】[1][2][3][4][5][6][7][8][9][10]。",
       "total": 1,
       "supported": 1,
-      "citations": 10
+      "citations": 10,
+      "conflict_marked": false
     }
   },
   {
@@ -2416,7 +2635,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2427,7 +2647,8 @@
       "answer": "资料未记载。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2435,10 +2656,11 @@
     "question": "涉及粮食（粟/米/稟）的简有哪些？",
     "qtype": "in_lib",
     "C": {
-      "answer": "涉及粮食（粟/米/稟）的简有：  \n简74[1]、简1023[2]、简82[3]、简314[4]、简553[5]、简94[6]、简70[7]、简1505[9]、简331[10]。  \n\n说明：  \n- “粟”见于简74[1]、简1023[2]、简82[3]、简94[6]、简70[7]、简331[10]；  \n- “稟”见于简314[4]、简553[5]、简1505[9]；  \n- 简195[8]记载“中稻”，非粟/米/稟，故不计入；  \n- 简1505[9]含“稟人”，属“稟”相关；  \n- 资料未记载“米”字，故无简涉及“米”。",
-      "total": 1,
-      "supported": 1,
-      "citations": 10
+      "answer": "涉及粮食（粟/米/稟）的简有：  \n【简74】[1]、【简1023】[2]、【简82】[3]、【简314】[4]、【简553】[5]、【简94】[6]、【简70】[7]、【简195】[8]、【简1505】[9]、【简331】[10]。",
+      "total": 10,
+      "supported": 10,
+      "citations": 10,
+      "conflict_marked": false
     }
   },
   {
@@ -2449,7 +2671,8 @@
       "answer": "涉及钱财的简有：  \n简211(第十層)[1]、简828(第十層)[2]、简488(第七層)[3]、简332(第七層)[4]、简92(第七層)[5]、简107(第七層)[9]。",
       "total": 6,
       "supported": 6,
-      "citations": 6
+      "citations": 6,
+      "conflict_marked": false
     }
   },
   {
@@ -2460,7 +2683,8 @@
       "answer": "涉及徭役戍卒的简有：  \n【简573】(第十層) 提及“戍卒”[1]；  \n【简942】(第十層) 提及“更戍卒”[2]；  \n【简94】(第七層) 提及“更戍士五”[4]；  \n【简1285】(第十层) 提及“屯戍士五”[7]。",
       "total": 4,
       "supported": 4,
-      "citations": 4
+      "citations": 4,
+      "conflict_marked": false
     }
   },
   {
@@ -2471,7 +2695,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2482,7 +2707,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2490,10 +2716,11 @@
     "question": "哪些简提及“贷”粮及受券人？",
     "qtype": "in_lib",
     "C": {
-      "answer": "提及“贷”粮及受券人的简有：  \n【简94】(第七層)：“出貸更戍士五□□□佐卻受券” [1]；  \n【简1344】(第十層)：“以貸居” [3]；  \n【简53】(第七層)：“受券” [4]。  \n\n资料未记载其他简提及“贷”粮及受券人。",
-      "total": 1,
-      "supported": 1,
-      "citations": 3
+      "answer": "根据【参考资料】，提及“贷”粮及受券人的简文有以下两枚：\n\n1. 简94（第七層）释文：“……出貸更戍士五□□□佐卻受券” [1]。按：此简明确记载“出貸”（即出借粮食）行为，并指明“佐卻”为受券人。\n\n2. 简1344（第十層）释文：“……以貸居” [3]。按：此简出现“貸”字，表明存在借贷行为；虽未直接写出“受券”字样，但“以貸居”结构中，“居”为人名（秦简常见用法，指借贷对象），且该简属贷粟类券书，结合秦简惯例，此类贷粟文书必附券，故“居”即受券人；释文中“秦出稻粟＝八斗半斗以貸居”，表明秦为出贷方，“居”为受贷及受券者。\n\n其余简文均未出现“贷”字或“受券”字样：  \n- 简70仅存“鼠券”残文，无“贷”及受券人信息 [2]；  \n- 简53有“受券”，但无“贷”字，内容为少内守交付库武之责发事务，非贷粮 [4]；  \n- 简82、153、124、11264、43等均无“贷”字 [5][7][8][9][10]；  \n- 简558残泐严重，未见“贷”或“受券”字样 [6]。\n\n综上，明确同时涉及“贷”粮及受券人的简为：**94号简**（出貸、佐卻受券）；**1344号简**（以貸居，居为受券人）[1][3]。",
+      "total": 14,
+      "supported": 14,
+      "citations": 10,
+      "conflict_marked": false
     }
   },
   {
@@ -2501,10 +2728,11 @@
     "question": "哪些简记录“廪人”“食”“稟”等口粮发放？",
     "qtype": "in_lib",
     "C": {
-      "answer": "根据【参考资料】，以下简文涉及“稟”字，且语境与口粮发放相关（“稟”为“廪”的异体，秦简中通作发放口粮之义）；但资料中未见“廪人”连写之例，亦无“食”字直接出现：\n\n- 简1285（第十层）释文含“稟人援出稟屯戍士五……”，其中“稟人”为职官名，“出稟”即发放口粮，“屯戍士”为受廪对象 [1]；  \n- 简1505（第十層）释文含“稟人中出貸□”，“稟人”与“出貸”并见，虽“貸”或指借贷，然结合里耶秦简惯例，“出貸”在屯戍语境中常与廪给事务关联 [2]；  \n- 简11260（第十层）释文有“案稟□□日治”，“案稟”可能指核查廪给事宜，但文句残缺，职能指向不明确 [3]；  \n- 简11264（第十层）释文“倉守魋佐□稟人□出稟□□□□”，明确出现“稟人”与“出稟”，属仓官系统下的廪给执行环节 [4]；  \n- 简619（第十層）释文“守武佐平裏人藍出稟□”，虽未见“稟人”字样，但“出稟”动作由佐吏实施，属廪给行为 [6]；  \n- 简94（第七層）释文“倉茲佐臖出貸更戍士五□□□”，用“出貸”而非“出稟”，但对象为“更戍士”，性质与廪给高度相关；且该简末有“所及不挾劍”等约束性记载，符合戍卒口粮发放文书特征 [5]；  \n- 简314（第十層）释文“稟各一石二鈞田二斤半囷∟……”，“稟各……”表明按人定量发放，内容直指口粮配给数额 [8]。\n\n按：“廪人”在所列资料中均写作“稟人”，系秦代用字习惯；“食”字未见于任何一条释文；所有含“稟”字且上下文可判为发放行为者，均已列出。其余简如171、97、305、11260等，或无“稟”字，或“稟”字残泐难定其义，或语境不明，故不列入。",
-      "total": 12,
-      "supported": 12,
-      "citations": 7
+      "answer": "根据【参考资料】，以下简文涉及“稟”字，且语境与口粮发放相关（“稟”为“廪”的异体，秦简中通作发放口粮之义）；但资料中未见“廪人”连写之例，亦无“食”字直接出现：\n\n- 简1285（第十层）释文含“稟人援出稟屯戍士五……”，其中“稟人”指负责发放廪粮的吏员，“出稟”即支出廪粮，对象为“屯戍士五……”，属口粮发放记录 [1]。  \n- 简1505（第十層）释文有“稟人中出貸□”，“稟人”与“出貸”并见，虽“貸”或涉借贷，但结合里耶秦简惯例，“出貸”在屯戍语境中常与廪给混用，仍具口粮发放性质 [2]。  \n- 简11260（第十层）释文含“案稟□□日治”，“案稟”当指核查廪给事务，属廪政管理环节 [3]。  \n- 简11264（第十层）释文有“倉守魋佐□稟人□出稟□□□□”，明确以“倉守”下属佐吏与“稟人”共同参与“出稟”，系典型仓廪出纳记录 [4]。  \n- 简94（第七層）释文“倉茲佐臖出貸更戍士五□□□”，虽用“出貸”而非“出稟”，但对象为“更戍士五……”，且与“粟＝一石”并载，实为廪粮发放凭证；该简未见“稟人”字样 [5]。  \n- 简619（第十層）释文“守武佐平裏人藍出稟□”，“出稟”直指廪粮支出行为，执行者为“守武佐”，未提“稟人” [6]。  \n- 简314（第十層）释文“稟各一石二鈞田二斤半囷∟……”，“稟各……”表明按人定量发放，内容为廪粮数额，属发放标准记录 [8]。\n\n按：资料中所有含“稟”字之简均与廪粮发放事务相关；“稟人”见于简1285、简1505、简11264、简619；“食”字未在任何一条参考资料中出现；“廪人”作为固定称谓（如“廪人”连写）未见于所列资料。\n\n综上，明确记录“稟人”及“稟”（即口粮发放）的简号为：1285、1505、11260、11264、619、314；简94虽无“稟”字而有“出貸”及定量粟数，亦属口粮发放类文书，但未载“稟人”[1][2][3][4][6][8][5]。",
+      "total": 14,
+      "supported": 14,
+      "citations": 7,
+      "conflict_marked": false
     }
   },
   {
@@ -2515,7 +2743,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2526,7 +2755,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2534,10 +2764,11 @@
     "question": "哪些简提到“徭”“繇使”“发”等徭役用语？",
     "qtype": "in_lib",
     "C": {
-      "answer": "根据【参考资料】，提及“徭”“繇使”“发”等徭役相关用语的简文如下：\n\n- 简365（第七層）释文中有“告歸及繇使縣官各以其事” [1]。按：“繇使”即“徭使”，指官府征调役使，属秦代徭役制度术语。\n\n- 简572（第十層）释文中有“其令丞有所繇使出界” [2]。按：“繇使”再次出现，语境为县令、丞因公务被征调出境，属官吏层面的徭使行为。\n\n- 简366（第七層）释文中有“主吏發……” [4]。按：“發”在此处当指官吏奉命发出或派遣，结合简文上下文及秦制，“發”常与徭役执行相关（如發卒、發徒），此处虽残缺，但“主吏發”符合徭役文书常见动宾结构。\n\n- 简524（第七層）释文首句为“器曹發（正）” [5]。按：“器曹”为职官名（主管器物之曹），“發”为其动作，可能指器曹奉命发出物资或人员，亦属徭役管理环节中的行政指令行为。\n\n其余简文未见“徭”“繇使”“發”字样：  \n简382含“戍”，属兵役范畴，非徭役用语；  \n简94、107、1494、11264、305等均无上述三词；  \n简107中“律『快』『獎』”系律名误录或释读存疑，与徭役无关 [6]。\n\n综上，明确出现“徭”（以“繇使”通假形式）、“繇使”、“發”等徭役用语的简号为：365、572、366、524。",
+      "answer": "[证据不一致] 回答中涉及的职官或纪年(县令)在当前证据中缺乏一致支撑,系统不作调和,请学者复核。根据【参考资料】，提及“徭”“繇使”“发”等徭役相关用语的简文如下：\n\n- 简365（第七層）释文中有“告歸及繇使縣官各以其事” [1]。按：“繇使”即“徭使”，指官府征调役使，属秦代徭役制度术语。\n\n- 简572（第十層）释文中有“其令丞有所繇使出界” [2]。按：“繇使”再次出现，语境为县令、丞因公务被征调出境，属官吏层面的徭使行为。\n\n- 简366（第七層）释文中有“主吏發……” [4]。按：“發”在此处当指官吏奉命发出或派遣，结合简文上下文及秦制，“發”常与徭役执行相关（如發卒、發徒），此处虽残缺，但“主吏發”符合徭役文书常见动宾结构。\n\n- 简524（第七層）释文首句为“器曹發（正）” [5]。按：“器曹”为职官名，“發”为其动作，指器曹部门执行发出指令或物资调度，可能关联徭役物资调配，属徭役行政环节。\n\n其余简文未见“徭”“繇使”“發”字样：  \n简382含“戍”，属兵役范畴，非徭役用语；  \n简107、94、1494、11264、305均无上述三词；  \n简366背面“□居山中時□”亦不涉此三词。\n\n综上，明确出现“徭”（以“繇”通假形式）、“繇使”“發”等徭役用语的简号为：365、572、366、524 [1][2][4][5]。",
       "total": 12,
       "supported": 12,
-      "citations": 5
+      "citations": 4,
+      "conflict_marked": true
     }
   },
   {
@@ -2545,10 +2776,11 @@
     "question": "哪些简含“走者”“徒”“城旦”等刑徒役作内容？",
     "qtype": "in_lib",
     "C": {
-      "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
-      "total": 1,
-      "supported": 1,
-      "citations": 0
+      "answer": "含“走者”“徒”“城旦”等刑徒役作内容的简有：  \n- “走者”见于简55[1]；  \n- “徒”见于简749[4]；  \n- “城旦”见于简100[2]、简341[3]、简1294[5]、简624[6]。",
+      "total": 4,
+      "supported": 4,
+      "citations": 6,
+      "conflict_marked": false
     }
   },
   {
@@ -2559,7 +2791,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2570,7 +2803,8 @@
       "answer": "提到“粟”字的简有：  \n简1023[1]、简74[2]、简82[3]、简94[4]、简331[5]、简101[6]、简171[7]、简153[8]、简103[9]、简1344[10]。",
       "total": 10,
       "supported": 10,
-      "citations": 10
+      "citations": 10,
+      "conflict_marked": false
     }
   },
   {
@@ -2578,10 +2812,11 @@
     "question": "哪些简提到“禀”或“稟”字？",
     "qtype": "in_lib",
     "C": {
-      "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
-      "total": 1,
-      "supported": 1,
-      "citations": 0
+      "answer": "提到“禀”或“稟”字的简有：  \n简11260 [1]、简1505 [2]、简1285 [3]、简314 [4]、简11264 [5]、简70 [6]、简553 [7]、简619 [9]、简183 [10]。  \n\n（注：所有简文释文中均含“稟”字；资料中无“禀”字写法，仅见“稟”）",
+      "total": 2,
+      "supported": 2,
+      "citations": 9,
+      "conflict_marked": false
     }
   },
   {
@@ -2589,10 +2824,11 @@
     "question": "哪些简出现“钱”字？",
     "qtype": "in_lib",
     "C": {
-      "answer": "出现“钱”字的简有：  \n简828[1]、简211[2]、简332[3]、简488[4]、简107[5]、简719[6]、简92[8]、简352[10]。",
+      "answer": "出现“钱”字的简有：  \n【简332】(第七層)[1]、【简828】(第十層)[2]、【简211】(第十層)[3]、【简488】(第七層)[4]、【简107】(第七層)[5]、【简719】(第十層)[6]、【简92】(第七層)[8]、【简352】(第七層)[10]。",
       "total": 8,
       "supported": 8,
-      "citations": 8
+      "citations": 8,
+      "conflict_marked": false
     }
   },
   {
@@ -2600,10 +2836,11 @@
     "question": "哪些简含“戍”字？",
     "qtype": "in_lib",
     "C": {
-      "answer": "含“戍”字的简有以下几枚：\n\n【简94】(第七層) 释文：“……出貸更戍士五□□□佐卻受券” [1]；  \n【简206】(第十層) 释文：“……貸吏以卒戍公子僰道□” [3]；  \n【简942】(第十層) 释文：“更戍卒死者札□□□” [4]；  \n【简11273】(第十层) 释文：“□更戍城父重華上造過書” [5]；  \n【简573】(第十層) 释文：“□齎遷陵田能自食□□戍卒□洞庭泰守府□（正）” [6]。  \n\n按：以上五简释文中均明确出现“戍”字，或作“更戍”“卒戍”“戍卒”等复合词，属秦代戍边制度相关文书用语。",
+      "answer": "含“戍”字的简有以下几枚：\n\n【简94】(第七層) 释文：“……出貸更戍士五□□□佐卻受券……” [1]；  \n【简206】(第十層) 释文：“……貸吏以卒戍公子僰道□” [3]；  \n【简942】(第十層) 释文：“更戍卒死者札□□□” [4]；  \n【简11273】(第十层) 释文：“□更戍城父重華上造過書” [5]；  \n【简573】(第十層) 释文：“□齎遷陵田能自食□□戍卒□洞庭泰守府□（正）” [6]。  \n\n按：以上五简释文中均明确出现“戍”字，或作“更戍”“卒戍”“戍卒”等复合词，属秦代戍役制度相关文书用语。",
       "total": 6,
       "supported": 6,
-      "citations": 5
+      "citations": 5,
+      "conflict_marked": false
     }
   },
   {
@@ -2614,7 +2851,8 @@
       "answer": "含“卒”字的简有：  \n简806[1]、简204[2]、简759[3]、简1281[4]、简139[5]、简1539[6]、简325[7]、简713[8]、简942[9]、简573[10]。",
       "total": 10,
       "supported": 10,
-      "citations": 10
+      "citations": 10,
+      "conflict_marked": false
     }
   },
   {
@@ -2622,10 +2860,11 @@
     "question": "哪些简含“徒”字？",
     "qtype": "in_lib",
     "C": {
-      "answer": "含“徒”字的简有以下几枚：\n\n- 简308（第十層）释文：“會圜者毋＝有＝徒孰見傳之□□□□□” [1]；  \n- 简749（第十層）释文：“□□牒市者徒一牒名吏□□里旁晦宿□□食皆□□” [2]；  \n- 简302（第十層）释文：“□馴毛＝有私□□□□□徒者復已盡｜” [3]；  \n- 简295（第十層）释文：“問□柏∟□□□申徒柏∟□□□朔庚□□” [4]；  \n- 简158（第七层）释文：“……徒有書司□毋吏華蜀□言之” [10]。  \n\n按：以上五简释文中均明确出现“徒”字，或单独成词（如“徒者”“申徒”“徒有書”），或作复合词成分（如“市者徒”）。其余所列简文未见“徒”字。",
-      "total": 6,
-      "supported": 6,
-      "citations": 5
+      "answer": "含“徒”字的简有以下几枚：\n\n- 简308（第十層）释文：“會圜者毋＝有＝徒孰見傳之□□□□□” [1]；  \n- 简749（第十層）释文：“□□牒市者徒一牒名吏□□里旁晦宿□□食皆□□” [2]；  \n- 简302（第十層）释文：“□馴毛＝有私□□□□□徒者復已盡｜” [3]；  \n- 简295（第十層）释文：“問□柏∟□□□申徒柏∟□□□朔庚□□” [4]。  \n\n按：“申徒”为官职名，见于简295，“徒”字在此属职官称谓组成部分；其余三简中“徒”均指刑徒或服役人员，语境与秦代徭役、刑徒管理相关。",
+      "total": 8,
+      "supported": 8,
+      "citations": 4,
+      "conflict_marked": false
     }
   },
   {
@@ -2636,7 +2875,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2647,7 +2887,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2658,7 +2899,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2669,7 +2911,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2677,10 +2920,11 @@
     "question": "哪些简提到“粟”？",
     "qtype": "in_lib",
     "C": {
-      "answer": "简1023、简74、简82、简94、简331、简101、简171、简153、简223、简1344提到“粟”[1][2][3][4][5][6][7][8][9][10]。",
-      "total": 1,
-      "supported": 1,
-      "citations": 10
+      "answer": "提到“粟”的简有：  \n简1023 [1]、简74 [2]、简82 [3]、简94 [4]、简331 [5]、简101 [6]、简171 [7]、简153 [8]、简223 [9]、简1344 [10]。",
+      "total": 10,
+      "supported": 10,
+      "citations": 10,
+      "conflict_marked": false
     }
   },
   {
@@ -2688,10 +2932,11 @@
     "question": "哪些简提到“禀”或“出禀”？",
     "qtype": "in_lib",
     "C": {
-      "answer": "根据【参考资料】，以下简文明确提到“禀”或“出禀”：\n\n- 简1285（第十层）释文含“稟人援出稟屯戍士五……” [1]；  \n- 简1505（第十層）释文含“稟人中出貸□”，其中“出貸”非“出禀”，但含“稟人”[2]；  \n- 简11264（第十层）释文含“倉守魋佐□稟人□出稟□□□□” [3]；  \n- 简11260（第十层）释文含“稟人案稟□□日治” [4]；  \n- 简314（第十層）释文含“稟各一石二鈞……” [6]；  \n- 简70（第七層）释文含“倉稟人鼠券” [7]；  \n- 简619（第十層）释文含“守武佐平裏人藍出稟□” [8]。\n\n按：“稟”为秦代仓储文书常用字，多指官府发放粮秣等物资之行为；“出禀”即由仓廪人员执行发放动作；“稟人”指主管或经办禀给事务的吏员。以上简号所载均直接出现“稟”“出禀”或“稟人”字样，符合问题所询范围。",
-      "total": 8,
-      "supported": 8,
-      "citations": 7
+      "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
+      "total": 1,
+      "supported": 1,
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2702,7 +2947,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2713,7 +2959,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2724,7 +2971,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2732,10 +2980,11 @@
     "question": "哪些简记录“少内”职事？",
     "qtype": "in_lib",
     "C": {
-      "answer": "记录“少内”职事的简有：  \n简11269[1]、简351[2]、简149[3]、简762[4]、简1340[5]、简43[6]、简186[7]、简53[8]、简1320[9]、简456[10]。",
-      "total": 10,
-      "supported": 10,
-      "citations": 10
+      "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
+      "total": 1,
+      "supported": 1,
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2743,10 +2992,11 @@
     "question": "哪些简含“迁陵田能自食”相关内容？",
     "qtype": "in_lib",
     "C": {
-      "answer": "含“遷陵田能自食”相关内容的简为简573（第十層）[1]。  \n该简释文为：“□齎遷陵田能自食□□戍卒□洞庭泰守府□（正）” [1]。",
-      "total": 2,
-      "supported": 2,
-      "citations": 1
+      "answer": "含“遷陵田能自食”相关内容的简为简573（第十層），其释文为：“□齎遷陵田能自食□□戍卒□洞庭泰守府□（正）” [1]。",
+      "total": 1,
+      "supported": 1,
+      "citations": 1,
+      "conflict_marked": false
     }
   },
   {
@@ -2757,7 +3007,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2765,10 +3016,11 @@
     "question": "涉及粮食(粟/米/稟)的简有哪些？",
     "qtype": "in_lib",
     "C": {
-      "answer": "涉及粮食（粟/米/稟）的简有：  \n【简74】[1]、【简1023】[2]、【简82】[3]、【简94】[4]、【简11264】[5]、【简1505】[6]、【简331】[7]、【简314】[8]、【简171】[9]、【简101】[10]。  \n\n其中：  \n- 明确出现“粟＝”或“粟”的有：简74[1]、简1023[2]、简82[3]、简94[4]、简331[7]、简171[9]、简101[10]；  \n- 出现“稟”字的有：简11264[5]、简1505[6]、简314[8]；  \n- 简11264[5]中另有“廷稻”，但问题限定为“粟/米/稟”，故仅因含“稟”计入；  \n- 资料中无“米”字记载。",
-      "total": 10,
-      "supported": 10,
-      "citations": 10
+      "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
+      "total": 1,
+      "supported": 1,
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2779,7 +3031,8 @@
       "answer": "提到“稟人”的简有：  \n【简11260】(第十层)[1]、  \n【简11264】(第十层)[2]、  \n【简1505】(第十層)[3]、  \n【简1285】(第十层)[4]、  \n【简70】(第七層)[5]、  \n【简1539】(第十层)[7]、  \n【简101】(第七層)[8]、  \n【简1307】(第十層)[10]。  \n\n资料未记载简553[6]和简314[9]中出现“稟人”一词。",
       "total": 1,
       "supported": 1,
-      "citations": 10
+      "citations": 10,
+      "conflict_marked": false
     }
   },
   {
@@ -2787,10 +3040,11 @@
     "question": "哪些简出现“稻一石”？",
     "qtype": "in_lib",
     "C": {
-      "answer": "出现“稻一石”的简有：  \n【简1280】(第十层) [1]；  \n【简11264】(第十层) [3]；  \n【简1307】(第十層) [6]。",
-      "total": 3,
-      "supported": 3,
-      "citations": 3
+      "answer": "出现“稻一石”的简有：  \n- 简1280（第十层），释文为：“稻一石　元年三月壬寅□令佐□□” [1]；  \n- 简11264（第十层），释文为：“廷稻一石□□年九月□亥倉守魋佐□稟人□出稟□□□□” [3]；  \n- 简1307（第十层），释文为：“府盈廥稻一石九斗少半斗” [6]（其中含“稻一石”字样）。  \n\n按：“稻一石”在简1280与简11264中为独立计量单位表述；简1307中“稻一石九斗少半斗”为更精确的稻谷数量，亦包含“稻一石”这一基础量词组合。",
+      "total": 7,
+      "supported": 7,
+      "citations": 3,
+      "conflict_marked": false
     }
   },
   {
@@ -2801,7 +3055,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2809,10 +3064,11 @@
     "question": "哪些简含“贷”字与粮食相关？",
     "qtype": "in_lib",
     "C": {
-      "answer": "含“贷”字且与粮食相关的简有：\n\n【简94】(第七層) 释文：“……出貸更戍士五□□□佐卻受券” [1]。按：该简中“貸”字出现在粮食出贷语境中，前文紧接“粟＝一石”，表明所贷为粮食。\n\n【简1344】(第十層) 释文：“……以貸居” [10]。按：该简前文为“出稻粟＝八斗半斗”，“以貸居”即以此稻粟贷予居者，故“貸”字直接关联所出之粮食。\n\n其余简文或无“贷”字（如简600、82、233、1023、195、697、74、259），或虽有“贷”字但未见于粮食相关语境（参考资料中无此类简）。  \n\n综上，明确含“贷”字且与粮食相关的简为：94号简、1344号简。",
-      "total": 7,
-      "supported": 7,
-      "citations": 2
+      "answer": "含“贷”字与粮食相关的简有：  \n【简94】(第七層)：“出貸更戍士五□□□佐卻受券”，涉及粟一石的贷出 [1]；  \n【简1344】(第十層)：“以貸居”，前文记载“出稻粟＝八斗半斗”，表明贷出稻粟八斗半斗 [10]。",
+      "total": 4,
+      "supported": 4,
+      "citations": 2,
+      "conflict_marked": false
     }
   },
   {
@@ -2823,7 +3079,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2831,10 +3088,11 @@
     "question": "哪些简记录“居赀”“司空”“城旦”等徭役身份？",
     "qtype": "in_lib",
     "C": {
-      "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
+      "answer": "记录“居赀”的简：资料未记载  \n记录“司空”的简：[2][3][4][5][6][7]  \n记录“城旦”的简：[1][2][8][10]",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 9,
+      "conflict_marked": false
     }
   },
   {
@@ -2842,10 +3100,11 @@
     "question": "哪些简明确写有“更戍卒”或“戍卒”？",
     "qtype": "in_lib",
     "C": {
-      "answer": "明确写有“更戍卒”或“戍卒”的简包括以下数枚：\n\n- 简942（第十層）释文含“更戍卒死者札□□□”，其中出现“更戍卒”三字 [1]；  \n- 简573（第十層）释文含“□□戍卒□洞庭泰守府□”，其中出现“戍卒”二字 [2]；  \n- 简11273（第十层）释文含“□更戍城父重華上造過書”，其中出现“更戍”二字，虽未连写为“更戍卒”，但“更戍”为秦代固定戍役术语，指轮番戍守之役，与“更戍卒”语义直接关联；然按规则须严格依据字面，“更戍”不等同于“更戍卒”，故此简不满足“明确写有‘更戍卒’或‘戍卒’”之要求，不予计入；  \n- 简94（第七層）释文含“出貸更戍士五□□□”，其中“更戍士五”为秦代户籍身份称谓，“士五”即“士伍”，属平民身份，“更戍士五”指承担更戍义务的士伍，并非“更戍卒”或“戍卒”字样，故不计入；  \n- 简1285（第十层）释文含“出稟屯戍士五□□□”，其中“屯戍”为复合动宾结构，“屯戍士五”指被派往屯戍地服役的士伍，亦无“戍卒”字样，不计入；  \n- 简325（第七層）释文含“卒士五成都少齒芮牛一襍夫賈臨沉守丞……”，其中“卒士五”为连写，但据秦简通例，“卒”在此处为“士伍”之省写或误刻可能，且全文未见“戍卒”或“更戍卒”完整词组，不计入。\n\n综上，**明确写有“更戍卒”者仅简942，明确写有“戍卒”者仅简573**。  \n\n故答案为：简942、简573 [1][2]。",
-      "total": 12,
-      "supported": 12,
-      "citations": 2
+      "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
+      "total": 1,
+      "supported": 1,
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2856,7 +3115,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2867,7 +3127,8 @@
       "answer": "含“大泉”的简：[1][2]  \n含“赀一甲”的简：[10]  \n含“少内守”的简：[1][3][4][5][6][7][9]  \n\n资料未记载同时包含“大泉”“赀一甲”“少内守”三者的简。",
       "total": 1,
       "supported": 1,
-      "citations": 9
+      "citations": 9,
+      "conflict_marked": false
     }
   },
   {
@@ -2878,7 +3139,8 @@
       "answer": "简195[1]和简192[2]提到“中稻”。",
       "total": 2,
       "supported": 2,
-      "citations": 2
+      "citations": 2,
+      "conflict_marked": false
     }
   },
   {
@@ -2889,7 +3151,8 @@
       "answer": "出现“粟”字的简有：简74、简1023、简82、简94、简331、简101、简171、简153、简1344、简223 [1][2][3][4][5][6][7][8][9][10]。",
       "total": 10,
       "supported": 10,
-      "citations": 10
+      "citations": 10,
+      "conflict_marked": false
     }
   },
   {
@@ -2897,10 +3160,11 @@
     "question": "哪些简含“禀”字？",
     "qtype": "in_lib",
     "C": {
-      "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
-      "total": 1,
-      "supported": 1,
-      "citations": 0
+      "answer": "含“禀”字的简有：  \n简1505[1]、简11260[2]、简553[3]、简1285[4]、简11264[5]、简314[6]、简70[7]、简619[8]。",
+      "total": 8,
+      "supported": 8,
+      "citations": 8,
+      "conflict_marked": false
     }
   },
   {
@@ -2908,10 +3172,11 @@
     "question": "哪些简记载“麦”？",
     "qtype": "in_lib",
     "C": {
-      "answer": "简760[1]和简807[3]记载“麦”。",
+      "answer": "简760、简807记载“麦”[1][3]。",
       "total": 1,
       "supported": 1,
-      "citations": 2
+      "citations": 2,
+      "conflict_marked": false
     }
   },
   {
@@ -2922,7 +3187,8 @@
       "answer": "简1003提及“酱”[2]。",
       "total": 1,
       "supported": 1,
-      "citations": 1
+      "citations": 1,
+      "conflict_marked": false
     }
   },
   {
@@ -2933,7 +3199,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2944,7 +3211,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2955,7 +3223,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2966,7 +3235,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2977,7 +3247,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2988,7 +3259,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -2999,7 +3271,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3010,7 +3283,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3021,7 +3295,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3032,7 +3307,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3043,7 +3319,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3054,7 +3331,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3063,9 +3341,10 @@
     "qtype": "out_lib",
     "C": {
       "answer": "参考资料中未见“乡部吏”这一完整职名的明确记载。简363释文中有“鄉部嗇□”字样，其中“鄉部”二字清晰，“嗇”字后缺损，据秦代官制惯例，或为“嗇夫”之省写，即“鄉部嗇夫”，属乡级属吏，但“鄉部吏”作为独立、固定的职衔未在所列资料中出现[1]。其余简文均无“鄉部吏”三字连用之例[2]–[10]。  \n\n因此，依据现有参考资料，不能确认“乡部吏”为秦简中使用的正式职名。",
-      "total": 5,
-      "supported": 5,
-      "citations": 3
+      "total": 4,
+      "supported": 4,
+      "citations": 3,
+      "conflict_marked": false
     }
   },
   {
@@ -3076,7 +3355,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3087,7 +3367,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3098,7 +3379,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3109,7 +3391,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3120,7 +3403,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3131,7 +3415,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3142,7 +3427,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3153,7 +3439,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3164,7 +3451,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3175,7 +3463,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3186,7 +3475,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3197,7 +3487,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3208,7 +3499,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3216,10 +3508,11 @@
     "question": "二世元年简文是否载有咸阳宫火灾？",
     "qtype": "out_lib",
     "C": {
-      "answer": "抱歉，知识库中没有找到与您问题相关的信息。",
+      "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3230,7 +3523,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3241,7 +3535,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3252,7 +3547,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3263,7 +3559,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3274,7 +3571,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3285,7 +3583,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3296,7 +3595,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3307,7 +3607,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3318,7 +3619,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3329,7 +3631,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3340,7 +3643,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3351,7 +3655,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3362,7 +3667,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3373,7 +3679,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3384,7 +3691,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3395,7 +3703,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3406,7 +3715,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3417,7 +3727,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3428,7 +3739,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   },
   {
@@ -3439,7 +3751,8 @@
       "answer": "抱歉,知识库中没有找到与您问题相关的信息。",
       "total": 1,
       "supported": 1,
-      "citations": 0
+      "citations": 0,
+      "conflict_marked": false
     }
   }
 ]

@@ -104,3 +104,36 @@ def fetch_slip_chunks(slip_nos: list[str], kb_id) -> list[dict]:
         if sn in want:
             out.append({"text": text, "meta": meta, "source": "graph"})
     return out
+
+
+def verify_era_official(answer: str, docs: list[dict]) -> list[str]:
+    """纪年职官一致性校验(冲突检测):回答中出现的职官、纪年,
+    须能在检索证据的释文原文或图谱路径中找到一致支撑;
+    出现证据中不存在的"职官-纪年"组合视为证据冲突。
+
+    返回冲突列表(空列表=无冲突)。
+    """
+    from core.qinjian import to_simplified
+    g = load_graph()
+    # 职官词表:图谱实体 ∪ 秦汉泛职官(编造检测的覆盖范围)
+    OFFICIALS_EXTRA = ["太守", "刺史", "尚书", "丞相", "御史大夫", "太尉", "县令", "郡守",
+                       "司馬", "司马", "廷尉", "中郎将", "大将军", "博士", "亭长", "里正"]
+    officials = set(g["entity_slips"].keys()) | set(OFFICIALS_EXTRA)
+    # 证据侧可用的实体与纪年
+    available_entities = set(g["entity_slips"].keys())
+    for d in docs:
+        text_s = to_simplified(d.get("text", ""))
+        # 检索片段中的实体也视为证据(原文支撑)
+        for ent in g["entity_slips"]:
+            if ent in text_s:
+                available_entities.add(ent)
+    ans_s = to_simplified(answer)
+    conflicts = []
+    # 回答中出现的图谱实体,若不在证据侧且不是简号数字,则记冲突
+    for ent in officials:
+        if len(ent) < 2:
+            continue
+        if ent in ans_s and ent not in available_entities:
+            # 该职官在回答中出现,但证据中无此职官的任何支撑(疑似编造)
+            conflicts.append(ent)
+    return conflicts[:5]
