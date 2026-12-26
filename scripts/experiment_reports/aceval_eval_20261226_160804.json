@@ -1,0 +1,587 @@
+[
+  {
+    "subject": "allusions_and_idioms",
+    "question": "以下古代人物与其所关联的历史典故之间存在不匹配的是（    ）。",
+    "gold": "C",
+    "A_choice": "C",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "allusions_and_idioms",
+    "question": "在王安石的《元日》诗句“爆竹声中一岁除，春风送暖入屠苏”中，“屠苏”一词所寓指的古代习俗实为：",
+    "gold": "D",
+    "A_choice": "D",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "allusions_and_idioms",
+    "question": "下列蕴含深厚儒家哲理且源自《孟子》一书的典故是(   )。",
+    "gold": "C",
+    "A_choice": "C",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "allusions_and_idioms",
+    "question": "在秦朝历史背景下，下面哪个成语生动再现了与秦始皇密切相关的历史事件或人物行为?",
+    "gold": "A",
+    "A_choice": "A",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "allusions_and_idioms",
+    "question": "成语“一琴一鹤”源自宋代名臣邵雍的事迹，它所寓意的形象被用来形容古代官员何种高尚品格？",
+    "gold": "A",
+    "A_choice": "B",
+    "A_correct": false,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "art_and_cultural_heritage",
+    "question": "五代南唐时期著名画家顾闳中的绘画名作是",
+    "gold": "D",
+    "A_choice": "D",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "art_and_cultural_heritage",
+    "question": "中国古代建筑作为一个独特体系，是在()时期基本形成的。",
+    "gold": "A",
+    "A_choice": "A",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "art_and_cultural_heritage",
+    "question": "下列书法家以草书著书的是()",
+    "gold": "B",
+    "A_choice": "B",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "art_and_cultural_heritage",
+    "question": "“说唱俑”、“马踏飞燕”是（)雕塑艺术中的杰出代表。",
+    "gold": "C",
+    "A_choice": "C",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "art_and_cultural_heritage",
+    "question": "中国拱券结构大致出现于",
+    "gold": "C",
+    "A_choice": "C",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "event_extraction",
+    "question": "根据\"珪终以原拟上，帝不悦，召语刘大夏。对曰：刑官执法乃其职，未可深罪。帝默然久之，曰：朕亦知珪老成不易得，但此事太执耳",
+    "gold": "C",
+    "A_choice": "C",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "event_extraction",
+    "question": "根据“左右引逵使叩头，逵叱之曰：安有国家长吏为贼叩头！援怒，将斩之。绛吏民闻将杀逵，皆乘城呼曰：负要杀我贤君，宁俱死耳！",
+    "gold": "A",
+    "A_choice": "A",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "event_extraction",
+    "question": "根据“宗明抗疏救，且曰：连坐非善政。今以一人妄言，必究主使，廷臣孰不惧？况名搒掠已极，当严冬或困毙，将为仁明累。帝大怒，",
+    "gold": "D",
+    "A_choice": "D",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "event_extraction",
+    "question": "根据\"其后权以谗邪，数责让陆议，议愤恚致卒。\"可知，陆议是因为什么而愤恚？",
+    "gold": "B",
+    "A_choice": "B",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "event_extraction",
+    "question": "根据\"六月丁巳，车驾北巡。秋七月甲申，帝自白鹿陂西行，大狝于牛川。登釜山，临殷繁水而南，观于九十九泉。\"可知，皇帝在秋七",
+    "gold": "C",
+    "A_choice": "C",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "geography",
+    "question": "古地名‘长安’在现代对应哪个地区？",
+    "gold": "C",
+    "A_choice": "C",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "geography",
+    "question": "古地名‘大都’在现代对应哪个地区？",
+    "gold": "A",
+    "A_choice": "A",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "geography",
+    "question": "古地名‘云中’在现代对应哪个地区？",
+    "gold": "D",
+    "A_choice": "D",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "geography",
+    "question": "古地名‘磁州’这一名字，在历史上首次出现于哪个朝代？",
+    "gold": "A",
+    "A_choice": "A",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "geography",
+    "question": "羁縻府州是()代设置的一种特定的地方行政区划体系。",
+    "gold": "B",
+    "A_choice": "B",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "historical_facts",
+    "question": "甲骨文中，‘王’字由一把斧形所构成，暗示着古时军事领袖的征战权限。于战国时期，孟子阐述了“以力假仁者霸……以德行仁者王”",
+    "gold": "A",
+    "A_choice": "A",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "historical_facts",
+    "question": "宋元丰三年相比于北宋初期，南北方人口数量增长了4倍左右，影响南北方户数变化的主要因素是( )",
+    "gold": "D",
+    "A_choice": "D",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "historical_facts",
+    "question": "在孟子眼中，被标榜为“贱丈夫”的那部分民间商贾，初始其身份并不为法律所容，无缘进入城池之中的市集交易。他们唯有在远离城镇",
+    "gold": "B",
+    "A_choice": "C",
+    "A_correct": false,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "historical_facts",
+    "question": "据史料记载，唐初年间，中央至地方各级政府机构在行政事务处理上均需依赖尚书省的裁决与审定。表述为：“有事皆申尚书省取裁闻奏",
+    "gold": "A",
+    "A_choice": "A",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "historical_facts",
+    "question": "清代学者黄周星对元曲的评价中有言：“曲之体无他，不过八字尽之，曰少引圣籍，多发天然而已。”及“制曲之诀无他，不过四字尽之",
+    "gold": "C",
+    "A_choice": "C",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "lexical_pragmatics_analysis",
+    "question": "下列句子属于判断句的是()",
+    "gold": "D",
+    "A_choice": "D",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "lexical_pragmatics_analysis",
+    "question": "下列句中[]内的字用法不属于名词作状语的一项是：",
+    "gold": "B",
+    "A_choice": "B",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "lexical_pragmatics_analysis",
+    "question": "下列诗句中，修辞手法不相同的一组是",
+    "gold": "B",
+    "A_choice": "B",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "lexical_pragmatics_analysis",
+    "question": "下列诗句中，不属于比喻修辞手法的是",
+    "gold": "C",
+    "A_choice": "C",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "lexical_pragmatics_analysis",
+    "question": "找出与“披綉闼，俯雕花”对偶句式结构相同的一项。",
+    "gold": "D",
+    "A_choice": "D",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "philosophy_and_religion",
+    "question": "“尽其心者，知其性也；知其性，则知天也”体现的是（ ）思想",
+    "gold": "C",
+    "A_choice": "C",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "philosophy_and_religion",
+    "question": "关于王阳明的“诚意”说，理解错误的是",
+    "gold": "A",
+    "A_choice": "A",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "philosophy_and_religion",
+    "question": "五行思想是在（）中首次明确提出的。",
+    "gold": "B",
+    "A_choice": "B",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "philosophy_and_religion",
+    "question": "隋唐时期的兴盛的时代学问是（）。",
+    "gold": "D",
+    "A_choice": "D",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "philosophy_and_religion",
+    "question": "哲学在秦汉时期被称为（）。",
+    "gold": "A",
+    "A_choice": "A",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "poetry_appreciation",
+    "question": "转轴拨弦三两声，未成曲调先有情。弦弦掩抑声声思，似诉平生不得志。低眉信手续续弹，说尽心中无限事。轻拢慢捻抹复挑，初为《霓",
+    "gold": "C",
+    "A_choice": "C",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "poetry_appreciation",
+    "question": "诸门人送至龙里道中①（其一）  王守仁  蹊路高低入乱山，诸贤相送愧间关。  溪云压帽兼愁重，风雪吹衣着鬓斑。  花烛夜",
+    "gold": "B",
+    "A_choice": "C",
+    "A_correct": false,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "poetry_appreciation",
+    "question": "纸鸢，王令。谁作轻鸢壮远观，似嫌飞鸟未多端。才乘一线凭风去，便有愚儿仰面看。未必碧霄因可到，偶能终日遂为安。挟摇不起沧溟",
+    "gold": "B",
+    "A_choice": "B",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "poetry_appreciation",
+    "question": "鹧鸪天·寻菊花无有，戏作宋·辛弃疾。掩鼻人间臭腐场，古来惟有酒偏香。自从来住云烟畔，直到而今歌舞忙。呼老伴，共秋光。黄花",
+    "gold": "D",
+    "A_choice": "D",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "poetry_appreciation",
+    "question": "绮罗香·红叶张炎。万里飞霜，千林落木，寒艳不招春妒。枫冷吴江，独客又吟愁句。正船舣，流水孤村，似花绕、斜阳归路。甚荒沟、",
+    "gold": "A",
+    "A_choice": "A",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "sentence_pauses",
+    "question": "这是一段古文，“及忠贤逐南星攀龙大中次将及涟光斗光斗愤甚草奏劾忠贤及魏广微三十二斩罪拟十一月二日上之先遣妻子南还忠贤诇知",
+    "gold": "A",
+    "A_choice": "B",
+    "A_correct": false,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "sentence_pauses",
+    "question": "这是一段古文，“请于朝将拜疏愿以柳易播虽重得罪死不恨遇有以梦得事白上者梦得于是改刺连州。呜呼士穷乃见节义今夫平居里巷相慕",
+    "gold": "B",
+    "A_choice": "B",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "sentence_pauses",
+    "question": "这是一段古文，“韩子请诸子产曰昔起请夫环执政弗义弗敢复也今买诸商人商人曰必以闻敢以为请。子产对曰昔我先君桓公与商人皆出自",
+    "gold": "C",
+    "A_choice": "C",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "sentence_pauses",
+    "question": "这是一段古文，“楚发兵绝吴将盖馀属庸路吴兵不得还于是公子光谓专诸曰此时不可失不求何获且光真王嗣当立季子虽来不吾废也。专诸",
+    "gold": "A",
+    "A_choice": "D",
+    "A_correct": false,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "sentence_pauses",
+    "question": "这是一段古文，“玄卒亮躬耕陇亩好为梁父吟亮身高八尺少有群逸之才英霸之器容貌甚伟每自比于管仲乐毅时人莫许之也时左将军刘备以",
+    "gold": "A",
+    "A_choice": "A",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "social_customs",
+    "question": "《国语·齐语》中记载“美金以铸剑戟，试诸狗马；恶金以铸鉏夷斤斸，试诸壤。”请问春秋中期以前已经有哪种金属被用于铸造农具？",
+    "gold": "B",
+    "A_choice": "B",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "social_customs",
+    "question": "寒食节最初禁火的时间长达多久？",
+    "gold": "D",
+    "A_choice": "B",
+    "A_correct": false,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "social_customs",
+    "question": "被称为规格最高、菜点品种最多，且融合了满族和汉族两种风味的宴席叫什么？",
+    "gold": "C",
+    "A_choice": "C",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "social_customs",
+    "question": "在古代中国，尤其是明清时期，官员的服饰常常绣有各种动物，请问“锦鸡”这种图案象征着什么？",
+    "gold": "B",
+    "A_choice": "B",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "social_customs",
+    "question": "唐朝时期，人们在哪个节日上会赏花灯？",
+    "gold": "A",
+    "A_choice": "A",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "summarization_and_analysis",
+    "question": "房玄龄，临淄人。开皇中，皆谓隋祚方永，玄龄密白父曰：“【上无功德妄诛杀攘神器有之不为子孙立长久计淆置嫡庶竞侈僭相倾阋终当",
+    "gold": "C",
+    "A_choice": "C",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "summarization_and_analysis",
+    "question": "鱼我所欲也鱼，我所欲也，熊掌，亦我所欲也，二者不可得兼，舍鱼而取熊掌者也。生，亦我所欲也，义，亦我所欲也，二者不可得兼，",
+    "gold": "A",
+    "A_choice": "A",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "summarization_and_analysis",
+    "question": "谯国夫人者，高凉洗氏之女也。世为南越首领，跨据山洞，部落十余万家。夫人幼贤明，多筹略，在父母家，抚循部众，能行军用师，压",
+    "gold": "A",
+    "A_choice": "A",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "summarization_and_analysis",
+    "question": "左忠毅公逸事，方苞。先君子尝言，乡先辈左忠毅公视学京畿，一日，风雪严寒，从数骑出，微行入古寺，庀下一生伏案卧，文方成草。",
+    "gold": "B",
+    "A_choice": "B",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "summarization_and_analysis",
+    "question": "梁梦龙，字乾吉，真定人。嘉靖三十二年进士，改庶吉士。授兵科给事中，首劾吏部尚书李默。帝方顾默厚，不问。出核陕西军储。劾故",
+    "gold": "D",
+    "A_choice": "C",
+    "A_correct": false,
+    "C_refused": true,
+    "C_answer": "抱歉，知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "translation",
+    "question": "下列句子翻译错误的一项是（）",
+    "gold": "D",
+    "A_choice": "D",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "translation",
+    "question": "下列句子翻译错误的一项是（）",
+    "gold": "C",
+    "A_choice": "C",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "translation",
+    "question": "下列古诗文翻译错误的一项是（）",
+    "gold": "A",
+    "A_choice": "B",
+    "A_correct": false,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "translation",
+    "question": "下列古诗文翻译错误的一项是（）",
+    "gold": "A",
+    "A_choice": "D",
+    "A_correct": false,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "translation",
+    "question": "张洞字仲通，开封祥符人。父惟简，太常少卿。洞为人长大，眉目如画，自幼开悟，卓荦①不群。惟简异之，抱以访里之卜者。曰：“郎",
+    "gold": "B",
+    "A_choice": "B",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "word_sense_disambiguation",
+    "question": "下面选项中关于“适”在例句“事平，太祖召善明还都，谓之曰:“卿策沈攸之，虽复张良、陈平，适如此耳。””中的词义解释正确的",
+    "gold": "A",
+    "A_choice": "A",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "word_sense_disambiguation",
+    "question": "下面选项中关于“长”的词义解释相同的一项是？",
+    "gold": "A",
+    "A_choice": "A",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "word_sense_disambiguation",
+    "question": "下面选项中关于“爱”的词义解释相同的一项是？",
+    "gold": "C",
+    "A_choice": "C",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "word_sense_disambiguation",
+    "question": "下面选项中关于“许”的词义解释不相同的一项是？",
+    "gold": "C",
+    "A_choice": "C",
+    "A_correct": true,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  },
+  {
+    "subject": "word_sense_disambiguation",
+    "question": "下面选项中关于“发”在例句“不愤不启，不悱不[发]。”中的词义解释正确的一项是？",
+    "gold": "B",
+    "A_choice": "C",
+    "A_correct": false,
+    "C_refused": true,
+    "C_answer": "抱歉,知识库中没有找到与您问题相关的信息。"
+  }
+]
